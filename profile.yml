@@ -15,12 +15,21 @@ features:
         - hibernate
         - jquery
         - scaffolding
+repositories:
+    - "mavenCentral()"
 build:
+    repositories:
+        - "mavenCentral()"
+        - "gradlePluginPortal()"
     plugins:
+        - eclipse
+        - idea
         - org.graceframework.grace-app
     excludes:
         - org.graceframework.grace-core
 dependencies:
+    - scope: build
+      coords: "org.graceframework:grace-gradle-plugin:@grace.version@"
     - scope: console
       coords: "org.graceframework:grace-console"
     - scope: compile
@@ -35,3 +44,5 @@ dependencies:
       coords: "org.graceframework:grace-boot-web"
     - scope: compile
       coords: "org.graceframework:grace-plugin-services"
+    - scope: testCompile
+      coords: "org.graceframework:grace-boot-test"
