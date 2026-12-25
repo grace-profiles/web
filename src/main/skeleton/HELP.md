@@ -4,7 +4,7 @@
 
 For further reference, please consider the following sections:
 
-* [Official Gradle documentation](https://docs.gradle.org/9.9.2/userguide/userguide.html)
+* [Official Gradle documentation](https://docs.gradle.org/9.9.4/userguide/userguide.html)
 * [Spring Boot Gradle Plugin Reference Guide](https://docs.spring.io/spring-boot/4.0/gradle-plugin/index.html)
 * [Spring Web](https://docs.spring.io/spring-boot/4.0/reference/web/index.html)
 * [Groovy Documentation](https://docs.groovy-lang.org/docs/groovy-5.0.8/html/documentation/)
