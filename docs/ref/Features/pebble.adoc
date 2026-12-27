@@ -1,0 +1,20 @@
+== Pebble
+
+=== Description
+
+Adds Grace Views Pebble to the project.
+
+=== Usage
+
+Add `grace-views-pebble` dependency to build.gradle,
+
+[source,groovy]
+----
+dependencies {
+    implementation "org.graceframework.views:grace-views-pebble"
+}
+----
+
+=== Resources
+
+* https://github.com/graceframework/grace-views[Grace Views]

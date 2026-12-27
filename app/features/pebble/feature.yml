@@ -1,0 +1,4 @@
+description: Adds support for Grace Views Pebble
+dependencies:
+    - scope: compile
+      coords: "org.graceframework.views:grace-views-pebble"
