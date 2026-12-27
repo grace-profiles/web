@@ -1,0 +1,21 @@
+== Handlebars
+
+=== Description
+
+Adds Grace Views Handlebars to the project.
+
+=== Usage
+
+Add `grace-views-handlebars` dependency to build.gradle,
+
+[source,groovy]
+----
+dependencies {
+    implementation "org.graceframework.views:grace-views-handlebars"
+}
+----
+
+=== Resources
+
+* https://github.com/graceframework/grace-views[Grace Views]
+* https://handlebarsjava.dev[Handlebars.java]

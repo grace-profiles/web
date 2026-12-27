@@ -1,0 +1,4 @@
+description: Adds support for Grace Views Handlebars
+dependencies:
+    - scope: compile
+      coords: "org.graceframework.views:grace-views-handlebars"
