@@ -1,0 +1,4 @@
+description: Adds support for Grace Views Thymeleaf
+dependencies:
+    - scope: compile
+      coords: "org.graceframework.views:grace-views-thymeleaf"

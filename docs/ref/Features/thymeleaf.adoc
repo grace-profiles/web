@@ -1,0 +1,20 @@
+== Thymeleaf
+
+=== Description
+
+Adds Grace Views Thymeleaf to the project.
+
+=== Usage
+
+Add `grace-views-thymeleaf` dependency to build.gradle,
+
+[source,groovy]
+----
+dependencies {
+    implementation "org.graceframework.views:grace-views-thymeleaf"
+}
+----
+
+=== Resources
+
+* https://github.com/graceframework/grace-views[Grace Views]
