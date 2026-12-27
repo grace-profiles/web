@@ -1,0 +1,4 @@
+description: Adds support for Grace Views Velocity
+dependencies:
+    - scope: compile
+      coords: "org.graceframework.views:grace-views-velocity"
