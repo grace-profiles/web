@@ -1,0 +1,21 @@
+== Apache FreeMarker
+
+=== Description
+
+Adds Grace Views FreeMarker to the project.
+
+=== Usage
+
+Add `grace-views-freemarker` dependency to build.gradle,
+
+[source,groovy]
+----
+dependencies {
+    implementation "org.graceframework.views:grace-views-freemarker"
+}
+----
+
+=== Resources
+
+* https://github.com/graceframework/grace-views[Grace Views]
+* https://freemarker.apache.org[Apache FreeMarker]
