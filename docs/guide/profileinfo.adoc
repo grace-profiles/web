@@ -7,6 +7,7 @@ You will see an output similar to:
 ----
 Profile: web
 Version: {version}
+Grails Version: 2025.0.0-M1 > *
 Extends: base
 Description: Profile for Web applications
 
@@ -16,7 +17,6 @@ Name                           Description
 ----------------------------------------------------------------------------------------------------
 about                          About your application's environment
 assemble                       Creates a JAR or WAR archive for production deployment
-bug-report                     Creates a zip file that can be attached to issue reports for the current project [deprecated]
 clean                          Cleans a Grace application's compiled sources
 compile                        Compiles a Grace application
 console                        Runs the Grace interactive console
@@ -31,7 +31,6 @@ create-service                 Creates a Service
 create-taglib                  Creates a Tag Library
 create-unit-test               Creates a Unit Test
 create-view                    Creates a View
-dependency-report              Prints out the Grace application's dependencies [deprecated]
 package                        Packages a Grace application
 run-app                        Runs a Grace application
 run-command                    Executes Grace commands
@@ -56,10 +55,12 @@ freemarker                                         Adds support for Grace Views 
 geb                                                Adds Apache Geb 8.0, Selenium WebDriver 4.x to run functional tests
 groovy-templates                                   Adds support for Grace Groovy Templates
 gsp                                        +       Adds support for GSP to the project
+handlebars                                         Adds support for Grace Views Handlebars
 hibernate                                  +       Adds GORM for Hibernate to the project
 jquery                                     +       Adds jQuery javascript files
 mongodb                                            Adds GORM for MonogoDB to the project
 mustache                                           Adds support for Grace Views Mustache
+pebble                                             Adds support for Grace Views Pebble
 popper                                             Adds Popper javascript files
 rest                                               Adds support for JSON and Markup Views to the project
 scaffolding                                +       Adds support for the Grace Scaffolding
@@ -76,6 +77,7 @@ You will see that `web` profile extends `base` profile, and it provides some mor
 ----
 Profile: web
 Version: {version}
+Grails Version: 2025.0.0-M1 > *
 Extends: base
 Description: Profile for Web applications
 
@@ -98,8 +100,10 @@ bootstrap                                  +       Adds Bootstrap CSS and Icons
 fields                                     +       Adds custom Fields templates support Bootstrap
 freemarker                                         Adds support for Grace Views FreeMarker
 groovy-templates                                   Adds support for Grace Groovy Templates
+handlebars                                         Adds support for Grace Views Handlebars
 jquery                                     +       Adds jQuery javascript files
 mustache                                           Adds support for Grace Views Mustache
+pebble                                             Adds support for Grace Views Pebble
 popper                                             Adds Popper javascript files
 scaffolding                                +       Adds support for the Grace Scaffolding
 thymeleaf                                          Adds support for Grace Views Thymeleaf
