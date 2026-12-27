@@ -1,0 +1,21 @@
+== Groovy Templates
+
+=== Description
+
+Adds Grace Groovy Templates to the project.
+
+=== Usage
+
+Add `grace-views-groovy-templates` dependency to build.gradle,
+
+[source,groovy]
+----
+dependencies {
+    implementation "org.graceframework.views:grace-views-groovy-templates"
+}
+----
+
+=== Resources
+
+* https://github.com/graceframework/grace-views[Grace Views]
+* https://groovy-lang.org/templating.html[Groovy Template engines]
