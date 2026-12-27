@@ -1,3 +1,40 @@
+=== 2025.0.0-RC1
+
+link:{github}/releases/tag/v2025.0.0-RC1[release notes]
+
+⭐️ New Features
+
+* a0990b4 Add support create views for handlebars and pebble link:{github}/issues/137[#137]
+* 12aff25 Add new feature 'pebble' link:{github}/issues/136[#136]
+* a740da1 Add new feature 'handlebars' link:{github}/issues/135[#135]
+* 83db53b Add new command 'create-view' link:{github}/issues/134[#134]
+* 50bea55 Add new feature 'velocity' link:{github}/issues/133[#133]
+* a54728c Add new feature 'thymeleaf' link:{github}/issues/132[#132]
+* db7eb13 Add new feature 'mustache' link:{github}/issues/131[#131]
+* 8bfc4f0 Add new feature 'groovy-templates' link:{github}/issues/130[#130]
+* 70ca8a8 Add new feature 'freemarker' link:{github}/issues/129[#129]
+
+🛠 Improvements
+
+* Add release notes for 2025.0.0-M1
+* 2202c6b Update profileinfo.adoc link:{github}/issues/138[#138]
+* e559d0c Update profile.yml - add 'grailsVersion' property link:{github}/issues/128[#128]
+* bf7b957 Update HELP.md link:{github}/issues/127[#127]
+* ad8edbe Rename projectVersion to version link:{github}/issues/121[#121]
+* 6f3173a Add type and required for `force` option link:{github}/issues/120[#120]
+* 895b54c Update skeleton: upgrade to Gradle 9.9.4 link:{github}/issues/119[#119]
+* 215b007 Update web profile.yml See grace-profiles/base#149 link:{github}/issues/118[#118]
+
+🚀 Dependency Upgrades
+
+* f9eb22e Upgrade to Grace 2025.0.0-M4 link:{github}/issues/116[#116]
+* 925d91b Upgrade to Grace Profile: Base 2025.0.0-RC1 link:{github}/issues/117[#117]
+* 26e110e Upgrade to Gradle 9.9.4 link:{github}/issues/115[#115]
+
+⚙️ Tasks
+
+* Release v2025.0.0-RC1
+
 === 2025.0.0-M1
 
 link:{github}/releases/tag/v2025.0.0-M1[release notes]
